@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 45" fill="none">
+  <!-- Gold Accent Car & Key Icon -->
+  <g transform="translate(5, 5)">
+    <!-- Car Silhouette -->
+    <path d="M8 22 C 8 22, 12 14, 18 13 C 24 12, 34 12, 36 15 C 38 18, 44 20, 46 22 C 48 24, 49 26, 49 28 L 5 28 C 5 26, 6 23, 8 22 Z" fill="#f0a500" />
+    <path d="M12 28 C 12 30.2, 13.8 32, 16 32 C 18.2 32, 20 30.2, 20 28 Z" fill="#161b22" stroke="#f0a500" stroke-width="2" />
+    <path d="M34 28 C 34 30.2, 35.8 32, 38 32 C 40.2 32, 42 30.2, 42 28 Z" fill="#161b22" stroke="#f0a500" stroke-width="2" />
+    <!-- Key shape overlapping the back of the car -->
+    <path d="M37 13 L 42 13 L 42 15 L 40 15 L 40 17 L 39 17 L 39 13 Z" fill="#e6edf3" />
+    <circle cx="35" cy="13" r="2.5" fill="#e6edf3" />
+  </g>
+
+  <!-- Logo Text -->
+  <text x="62" y="24" fill="#e6edf3" font-family="'Inter', sans-serif" font-weight="800" font-size="19" letter-spacing="1.5">RCMS</text>
+  <text x="62" y="36" fill="#8b949e" font-family="'Inter', sans-serif" font-weight="600" font-size="9" letter-spacing="0.5">MUZAMMIL RENT A CAR</text>
+</svg>
